@@ -6,7 +6,7 @@ infrastructure (VPC, EKS, MSK, Aurora, ElastiCache, OpenSearch).
 ## Stack
 
 | Component                     | Pinned Version                              |
-| ----------------------------- | ------------------------------------------- |
+|-------------------------------|---------------------------------------------|
 | Terraform                     | `>= 1.10.0`                                 |
 | AWS Provider                  | `~> 6.0`                                    |
 | terraform-aws-modules/vpc/aws | `~> 6.0`                                    |
